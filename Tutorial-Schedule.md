@@ -10,10 +10,10 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 1. 1030-1050:  ~~Hope Voyce~~
 2. 1100-1120: Finn Weaver
 3. 1130-1150: Wiktoria Witczak
-4. 1200-1220: April Chu
-5. 1230-1250: Colin Reineberg
-6. 1400-1420: Connie Balaam
-7. 1430-1450:  ~~James Gibbons-MacGregor~~
-8. 1500-1520: Kehinde Akinnusoye
-9. 1530-1550: Tingting Peng
-10. 1700-1720: Yufan Liu
+4. 1230-1250: Colin Reineberg
+5. 1400-1420: Connie Balaam
+6. 1430-1450:  ~~James Gibbons-MacGregor~~
+7. 1500-1520: Kehinde Akinnusoye
+8. 1530-1550: Tingting Peng
+9. 1700-1720: Yufan Liu
+10. 1730-1750: April Chu
