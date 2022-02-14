@@ -7,7 +7,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 1 - Monday 14th February 2022 (week 7 of 52)
 
-1. 1030-1050:  ~~Hope Voyce~~
+1. 1030-1050: April Chu
 2. 1100-1120: Finn Weaver
 3. 1130-1150: Wiktoria Witczak
 4. 1230-1250: Colin Reineberg
@@ -16,4 +16,3 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 7. 1500-1520: Kehinde Akinnusoye
 8. 1530-1550: Tingting Peng
 9. 1700-1720: Yufan Liu
-10. 1730-1750: April Chu
