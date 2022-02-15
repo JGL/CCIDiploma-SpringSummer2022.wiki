@@ -84,8 +84,8 @@ Group 17:
 3. ?
 
 Group 18:
-1. ?
-2. ? 
+1. Max Hilder
+2. Callum Beale
 3. ?
 
 Group 19:
