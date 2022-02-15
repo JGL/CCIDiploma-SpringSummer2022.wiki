@@ -10,7 +10,7 @@ Group 2:
 
 Group 3:
 1. Antonia Del Ens
-2. Zak 
+2. Zak Berry
 3. ?
 
 Group 4:
