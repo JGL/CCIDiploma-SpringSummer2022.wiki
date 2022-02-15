@@ -1,6 +1,6 @@
 Group 1:
 1. Alice Murray
-2. Morgan 
+2. Morgan Van't Hoff
 3. ?
 
 Group 2:
