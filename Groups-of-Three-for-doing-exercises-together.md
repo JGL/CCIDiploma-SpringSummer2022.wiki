@@ -1,5 +1,5 @@
 Group 1:
-1. Alice Murray
+1. Caitriona McAllister
 2. Morgan Van't Hoff
 3. Connie Balaam
 
