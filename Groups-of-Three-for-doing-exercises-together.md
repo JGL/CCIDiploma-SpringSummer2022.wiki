@@ -11,12 +11,12 @@ Group 2:
 Group 3:
 1. Antonia Del Ens
 2. Zak Berry
-3. ?
+3. Kate Fisher
 
 Group 4:
 1. PC: Beth Seeboo
-2. ? 
-3. ?
+2. April Chu
+3. Gil Sherman
 
 Group 5:
 1. PC: Connie Radford
@@ -30,8 +30,8 @@ Group 6:
 
 Group 7:
 1. PC: Jack Michael Carr
-2. ? 
-3. ?
+2. Alice
+3. Morgan 
 
 Group 8:
 1. Jordan Hall
@@ -45,18 +45,18 @@ Group 9:
 
 Group 10:
 1. PC: Klaudia Pacharew
-2. ? 
-3. ?
+2. Lauren Gray 
+3. Lauren Nasrallah
 
 Group 11:
-1. Lauren Gray
-2. Neil Chikono
-3. ?
+1. Neil Chikono
+2. Faye Matloub
+3.
 
 Group 12:
 1. PC: Mazano (Isaac) Semwayo
-2. ? 
-3. ?
+2. Archie Hassall
+3. Izzy Bassi
 
 Group 13:
 1. Naomi Liu
@@ -89,16 +89,21 @@ Group 18:
 3. ?
 
 Group 19:
-1. ?
+1. Alex Pavelescu
 2. ? 
 3. ?
 
 Group 20:
-1. ?
-2. ? 
+1. Beatričė Brėdikytė
+2. Ophelie Selz
 3. ?
 
 Group 21:
-1. ?
-2. ? 
-3. ?
+1. Elliott Highmore
+2. Max Owen
+3. Lalma Takoor
+
+Group 21:
+1. Finn Weaver
+2. Vlad Balan
+3. Vanessa Atanes-Enepi
