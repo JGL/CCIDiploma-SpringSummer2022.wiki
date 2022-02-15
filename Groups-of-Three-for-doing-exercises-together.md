@@ -1,12 +1,12 @@
 Group 1:
 1. Alice Murray
 2. Morgan Van't Hoff
-3. ?
+3. Connie Balaam
 
 Group 2:
 1. PC: Anatasia Prosina
 2. Ella Ross-Leahy
-3. ?
+3. Celune Acheampong
 
 Group 3:
 1. Antonia Del Ens
@@ -20,28 +20,28 @@ Group 4:
 
 Group 5:
 1. PC: Connie Radford
-2. ? 
-3. ?
+2. Lucien Sylvester 
+3. Tom Barling Gasson
 
 Group 6:
 1. PC: Daniel Melkvi
-2. ? 
-3. ?
+2. Ronnie Longfellow
+3. Jordan Sterry
 
 Group 7:
 1. PC: Jack Michael Carr
-2. Alice
-3. Morgan 
+2. Alice Murray
+3. Morgan Van't Hoff
 
 Group 8:
-1. Jordan Hall
-2. Megan Kennealy
-3. ?
+1. PC: Timeea Bolobita
+2. Jordan Hall
+3. Megan Kennealy
 
 Group 9:
 1. PC: Jordan Sterry
-2. ? 
-3. ?
+2. Beatričė Brėdikytė
+3. Ophelie Selz
 
 Group 10:
 1. PC: Klaudia Pacharew
@@ -51,7 +51,7 @@ Group 10:
 Group 11:
 1. Neil Chikono
 2. Faye Matloub
-3.
+3. Maria Bernal
 
 Group 12:
 1. PC: Mazano (Isaac) Semwayo
@@ -61,72 +61,34 @@ Group 12:
 Group 13:
 1. Naomi Liu
 2. Tingting Peng
-3. ?
+3. Jade Nicklin
 
 Group 14:
-1. Robyn Valentine
+1. PC: Vincenzo Ottino 
 2. Rowan Pacey
-3. ?
+3. Robyn Valentine
 
 Group 15:
-1. PC: Timeea Bolobita
-2. Meghan
-3.
+1. PC: Zak Berry
+2. Max Hilder
+3. Callum Beale
 
 Group 16:
-1. PC: Vincenzo Ottino
-2. ? 
-3. ?
-
-Group 17:
-1. PC: Zak Berry
-2. ? 
-3. ?
-
-Group 18:
-1. Max Hilder
-2. Callum Beale
-3. ?
-
-Group 19:
-1. Alex Pavelescu
-2. ? 
-3. ?
-
-Group 20:
-1. Beatričė Brėdikytė
-2. Ophelie Selz
-3. ?
-
-Group 21:
 1. Elliott Highmore
 2. Max Owen
 3. Lalma Takoor
 
-Group 21:
+Group 17:
 1. Finn Weaver
 2. Vlad Balan
 3. Vanessa Atanes-Enepi
 
-Group 22:
+Group 18:
 1. Sohyn Han
 2. Bertie Garnett
-3. 
+3. Alex Pavelescu
 
-Group 23:
-
-1. Ronnie Longfellow
-2. Jordan Sterry
-3. 
-
-Group 24:
-
-1. Maria Bernal
-2. 
-3. 
-
-Group 25:
-
-1. Tom Barling Gasson
-2. 
-3. 
+Group 19:
+1. PC: Timeea Bolobita
+2. Meghan
+3.
