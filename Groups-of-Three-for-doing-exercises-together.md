@@ -5,7 +5,7 @@ Group 1:
 
 Group 2:
 1. PC: Anatasia Prosina
-2. ? 
+2. Ella Ross-Leahy
 3. ?
 
 Group 3:
@@ -70,8 +70,8 @@ Group 14:
 
 Group 15:
 1. PC: Timeea Bolobita
-2. ? 
-3. ?
+2. Meghan
+3.
 
 Group 16:
 1. PC: Vincenzo Ottino
@@ -107,3 +107,26 @@ Group 21:
 1. Finn Weaver
 2. Vlad Balan
 3. Vanessa Atanes-Enepi
+
+Group 22:
+1. Sohyn Han
+2. Bertie Garnett
+3. 
+
+Group 23:
+
+1. Ronnie Longfellow
+2. Jordan Sterry
+3. 
+
+Group 24:
+
+1. Maria Bernal
+2. 
+3. 
+
+Group 25:
+
+1. Tom Barling Gasson
+2. 
+3. 
