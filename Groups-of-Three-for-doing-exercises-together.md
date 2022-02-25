@@ -89,6 +89,6 @@ Group 18:
 3. Alex Pavelescu
 
 Group 19:
-1. PC: Timeea Bolobita
-2. Meghan
+1. Dolly Swann
+2. 
 3.
