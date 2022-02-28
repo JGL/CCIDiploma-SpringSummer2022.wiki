@@ -13,9 +13,11 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1230-1250: Vlad Balan
 5. 1400-1420: Thomas Barling Gasson
 6. 1430-1450: Isabella Bassi
-7. 1500-1520: Calulum Beale
+7. 1500-1520: Callum Beale
 8. 1530-1550: Maria Bernal Abracos
-9. 1700-1720: Zak Berry
+9. 1600-1620: Zak Berry
+10. 1630-1650: Timeea Bolobita
+11. 1700-1720: Beatrice Bredikyte
 
 ## Weeks 2 and 3 of tutorials cancelled due to UCU strike action.
 
