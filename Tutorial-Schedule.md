@@ -5,7 +5,7 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 4 - Monday 14th February 2022 (week 10 of 52)
+## Week 4 - Monday 7th March 2022 (week 10 of 52)
 
 1. 1030-1050: Alex-Vaile Pavelescu
 2. 1100-1120: Celune Acheampong
