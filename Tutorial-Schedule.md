@@ -17,7 +17,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 8. 1530-1550: Maria Bernal Abracos
 9. 1600-1620: Zak Berry
 10. 1630-1650: Timeea Bolobita
-11. 1700-1720: Beatrice Bredikyte
+11. 1700-1720: Beatričė Brėdikytė
 
 ## Weeks 2 and 3 of tutorials cancelled due to UCU strike action.
 
