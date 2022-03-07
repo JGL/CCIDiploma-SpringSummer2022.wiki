@@ -13,7 +13,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Roberto Chiurazzi
 5. 1230-1250: Thom Deane
 6. 1400-1420: Antonia Del Ens
-7. 1430-1450: Lenk Della-Porta
+7. 1430-1450: Lenka Della-Porta
 8. 1700-1720: Kate Fisher
 9. 1730-1750: Alice Deptiva
 
