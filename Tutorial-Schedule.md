@@ -5,6 +5,21 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
+
+
+## Week 1 - Monday 14th February 2022 (week 7 of 52)
+
+1. 1030-1050: April Chu
+2. 1100-1120: Finn Weaver
+3. 1130-1150: Wiktoria Witczak
+4. 1230-1250: Colin Reineberg
+5. 1400-1420: Connie Balaam
+6. 1430-1450:  ~~James Gibbons-MacGregor~~
+7. 1500-1520: Kehinde Akinnusoye
+8. 1530-1550: Tingting Peng
+9. 1700-1720: Yufan Liu
+
+
 ## Week 4 - Monday 7th March 2022 (week 10 of 52)
 
 1. 1030-1050: Alex-Vaile Pavelescu
@@ -18,17 +33,3 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 9. 1600-1620: Zak Berry
 10. 1630-1650: Timeea Bolobita
 11. 1700-1720: Beatričė Brėdikytė
-
-## Weeks 2 and 3 of tutorials cancelled due to UCU strike action.
-
-## Week 1 - Monday 14th February 2022 (week 7 of 52)
-
-1. 1030-1050: April Chu
-2. 1100-1120: Finn Weaver
-3. 1130-1150: Wiktoria Witczak
-4. 1230-1250: Colin Reineberg
-5. 1400-1420: Connie Balaam
-6. 1430-1450:  ~~James Gibbons-MacGregor~~
-7. 1500-1520: Kehinde Akinnusoye
-8. 1530-1550: Tingting Peng
-9. 1700-1720: Yufan Liu
