@@ -95,5 +95,5 @@ Group 19:
 
 Group 20:
 1. Dolly Swann
-2. 
+2. Colin Reineberg
 3.
