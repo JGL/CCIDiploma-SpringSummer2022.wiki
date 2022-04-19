@@ -5,17 +5,13 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 5 - Monday 14th March 2022 (week 11 of 52)
+## Week 6 - Monday 25th April 2022 (week 17 of 52)
 
-1. 1030-1050: Huda Caglayan
-2. 1100-1120: Jack Carr
-3. 1130-1150: Neil Chikono
-4. 1200-1220: Roberto Chiurazzi
-5. 1230-1250: Thom Deane
-6. 1400-1420: Antonia Del Ens
-7. 1430-1450: Lenka Della-Porta
-8. 1700-1720: Kate Fisher
-9. 1730-1750: Alice Deptiva
+1. 1030-1050: Bertie Garnett
+2. 1100-1120: Lauren Gray
+3. 1130-1150: Owen Green
+
+Previously:
 
 ## Week 1 - Monday 14th February 2022 (week 7 of 52)
 
@@ -44,3 +40,15 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 9. 1600-1620: Zak Berry
 10. 1630-1650: Timeea Bolobita
 11. 1700-1720: Beatričė Brėdikytė
+
+## Week 5 - Monday 14th March 2022 (week 11 of 52)
+
+1. 1030-1050: Huda Caglayan
+2. 1100-1120: Jack Carr
+3. 1130-1150: Neil Chikono
+4. 1200-1220: Roberto Chiurazzi
+5. 1230-1250: Thom Deane
+6. 1400-1420: Antonia Del Ens
+7. 1430-1450: Lenka Della-Porta
+8. 1700-1720: Kate Fisher
+9. 1730-1750: Alice Deptiva
