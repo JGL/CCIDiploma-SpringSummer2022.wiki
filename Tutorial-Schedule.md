@@ -5,11 +5,9 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 6 - Monday 25th April 2022 (week 17 of 52)
+## Week 7 - Monday 9th May 2022 (week 19 of 52)
 
-1. 1030-1050: Bertie Garnett
-2. 1100-1120: Lauren Gray
-3. 1130-1150: Owen Green
+1. 1030-1050: Selin Guner
 
 Previously:
 
@@ -52,3 +50,9 @@ Previously:
 7. 1430-1450: Lenka Della-Porta
 8. 1700-1720: Kate Fisher
 9. 1730-1750: Alice Deptiva
+
+## Week 6 - Monday 25th April 2022 (week 17 of 52)
+
+1. 1030-1050: Bertie Garnett
+2. 1100-1120: Lauren Gray
+3. 1130-1150: Owen Green
