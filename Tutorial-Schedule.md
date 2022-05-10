@@ -7,7 +7,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 8 - Monday 16th May 2022 (week 20 of 52)
 
-1. 1030-1050: Jordan Hall
+1. 1030-1050: Selin Guner
 2. 1100-1120: Sohyun Han
 3. 1130-1150: Archie Hassall
 4. 1200-1220: Elliott Highmore
@@ -17,7 +17,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 7. 1500-1520: Iker Luengo
 8. 1530-1550: Zahra Massey
 9. 1600-1620: Faye Matloub
-10. 1630-1650: Caitriona McAllister
+10. 1630-1650: Beth Seeboo
 11. 1700-1720: Daniel Melkvi
 
 Previously:
