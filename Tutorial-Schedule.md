@@ -9,7 +9,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 1. 1030-1050: Selin Guner
 2. 1100-1120: Sohyun Han
-3. 1130-1150: ~~~Archie Hassall~~~
+3. 1130-1150: ~~Archie Hassall~~
 4. 1200-1220: Elliott Highmore
 4. 1230-1250: Max Hilder
 5. 1400-1420: Megan Kennealy
