@@ -12,7 +12,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1130-1150: ~~Archie Hassall~~
 4. 1200-1220: Elliott Highmore
 4. 1230-1250: Max Hilder
-5. 1400-1420: Megan Kennealy
+5. 1400-1420: ~~Megan Kennealy~~
 6. 1430-1450: Ronnie Longfellow
 7. 1500-1520: Iker Luengo
 8. 1530-1550: Zahra Massey
