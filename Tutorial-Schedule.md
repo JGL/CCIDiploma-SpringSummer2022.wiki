@@ -10,11 +10,12 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 1. 1030-1050: Alice Murray
 2. 1100-1120: Lauren Nasrallah
 3. 1130-1150: Jade Nicklin
-4. 1230-1250: Vincenzo Ottino
-5. 1400-1420: Max Owen
-6. 1430-1450: Rowan Pacey
-7. 1500-1520: Klaudia Pacharew
-8. 1530-1550: Chiara Pesci
+4. 1200-1220: Vasilisa Petrova
+5. 1230-1250: Vincenzo Ottino
+6. 1400-1420: Max Owen
+7. 1430-1450: Rowan Pacey
+8. 1500-1520: Klaudia Pacharew
+9. 1530-1550: Chiara Pesci
 
 Previously:
 
