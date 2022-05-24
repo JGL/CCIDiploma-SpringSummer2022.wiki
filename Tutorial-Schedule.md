@@ -5,20 +5,16 @@ Tutorials take place every Monday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 8 - Monday 16th May 2022 (week 20 of 52)
+## Week 9 - Monday 30th May 2022 (week 22 of 52)
 
-1. 1030-1050: Selin Guner
-2. 1100-1120: Sohyun Han
-3. 1130-1150: ~~Archie Hassall~~
-4. 1200-1220: Elliott Highmore
-4. 1230-1250: Max Hilder
-5. 1400-1420: ~~Megan Kennealy~~
-6. 1430-1450: Ronnie Longfellow
-7. 1500-1520: Iker Luengo
-8. 1530-1550: Zahra Massey
-9. 1600-1620: Faye Matloub
-10. 1630-1650: Beth Seeboo
-11. 1700-1720: Daniel Melkvi
+1. 1030-1050: Alice Murray
+2. 1100-1120: Lauren Nasrallah
+3. 1130-1150: Jade Nicklin
+4. 1230-1250: Vincenzo Ottino
+5. 1400-1420: Max Owen
+6. 1430-1450: Rowan Pacey
+7. 1500-1520: Klaudia Pacharew
+8. 1530-1550: Chiara Pesci
 
 Previously:
 
@@ -71,3 +67,18 @@ Previously:
 ## Week 7 - Monday 9th May 2022 (week 19 of 52)
 
 1. 1030-1050: Selin Guner
+
+## Week 8 - Monday 16th May 2022 (week 20 of 52)
+
+1. 1030-1050: Selin Guner
+2. 1100-1120: Sohyun Han
+3. 1130-1150: ~~Archie Hassall~~
+4. 1200-1220: Elliott Highmore
+4. 1230-1250: Max Hilder
+5. 1400-1420: ~~Megan Kennealy~~
+6. 1430-1450: Ronnie Longfellow
+7. 1500-1520: Iker Luengo
+8. 1530-1550: Zahra Massey
+9. 1600-1620: Faye Matloub
+10. 1630-1650: Beth Seeboo
+11. 1700-1720: Daniel Melkvi
